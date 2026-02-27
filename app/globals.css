@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #212529;
+}
+
+.container-x {
+  @apply mx-auto w-full max-w-[1280px] px-4 md:px-6 lg:px-8;
+}
+
+.gradient-bg {
+  background: linear-gradient(120deg, #003f87 0%, #0d63c6 60%, #1b8ee2 100%);
+}
